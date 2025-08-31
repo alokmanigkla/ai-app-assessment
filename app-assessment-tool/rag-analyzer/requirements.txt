@@ -1,0 +1,5 @@
+functions-framework
+google-cloud-firestore
+langchain-google-vertexai
+# Add credentials for local auth later if needed
+# google-auth

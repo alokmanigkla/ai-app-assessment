@@ -1,0 +1,6 @@
+functions-framework
+google-cloud-firestore
+google-cloud-storage
+PyPDF2
+python-docx
+openpyxl
